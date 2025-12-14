@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع المعلمة آلاء مسمح 🌸</title>
+    
+    <!-- استدعاء خط عربي جميل ومناسب للأطفال (Cairo) من جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================= تنسيقات الصفحة (CSS) ================= */
+        
+        /* 1. إعدادات عامة */
+        :root {
+            --primary-color: #FF9AA2; /* وردي ناعم */
+            --secondary-color: #B5EAD7; /* أخضر نعناعي */
+            --accent-color: #C7CEEA; /* بنفسجي فاتح */
+            --text-color: #4A4A4A;    /* رمادي غامق للنصوص */
+            --button-shadow: #E07A82; /* لون ظل الزر */
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #FFF7F3; /* خلفية كريمي فاتحة جداً */
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            overflow-x: hidden;
+        }
+
+        /* 2. الترويسة والقسم الرئيسي */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            animation: fadeInDown 1.5s ease;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: white;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #fff;
+            background-color: rgba(0,0,0,0.1);
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        /* 3. تصميم البطاقات (3D خفيف) */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 25px;
+            padding: 30px;
+            margin-bottom: 30px;
+            text-align: center;
+            /* تأثير الـ 3D والظلال */
+            box-shadow: 0 10px 0 #E0E0E0, 0 15px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            border: 2px solid #f0f0f0;
+        }
+
+        .card:hover {
+            transform: translateY(-5px); /* حركة خفيفة عند تمرير الماوس */
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-weight: 900;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* 4. تصميم الآية القرآنية */
+        .quran-box {
+            background-color: #E2F0CB;
+            border: 4px dashed #88B04B;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 1.5rem;
+            color: #556B2F;
+            margin: 20px 0;
+        }
+
+        /* 5. تصميم الأزرار (شكل 3D) */
+        .btn {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-family: 'Cairo', sans-serif;
+            border-radius: 15px;
+            cursor: pointer;
+            /* الظل السفلي الذي يعطي إيحاء الزر البارز */
+            box-shadow: 0 6px 0 var(--button-shadow);
+            transition: all 0.1s;
+            margin: 10px;
+        }
+
+        .btn:active {
+            /* عند الضغط ينزل الزر للأسفل */
+            box-shadow: 0 2px 0 var(--button-shadow);
+            transform: translateY(4px);
+        }
+
+        .btn-game {
+            background-color: var(--secondary-color);
+            color: #333;
+            box-shadow: 0 6px 0 #88B04B;
+        }
+
+        /* 6. تأثيرات الحركة (Animation) */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* تذييل الصفحة */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* تخصيص للعبة */
+        #game-result {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 15px;
+            min-height: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- القسم الأول: الترحيب (Hero Section) -->
+    <header>
+        <h1>مرحباً بكم في عالم آلاء! 🎈</h1>
+        <div class="subtitle">المعلمة الصغيرة والمبدعة</div>
+        <br><br>
+        <button class="btn" onclick="scrollToSection()">هيا نتعلم ونلعب! 👇</button>
+    </header>
+
+    <div class="container" id="content-start">
+        
+        <!-- القسم الثاني: من أنا -->
+        <div class="card">
+            <h2>🧸 من هي آلاء؟</h2>
+            <p>
+                أنا صديقتكم <strong>آلاء مسمح</strong>، عمري 19 سنة.<br>
+                أدرس تخصص <strong>"معلم صف"</strong> في <strong>جامعة جرش</strong>.<br>
+                حلمي أن أجعل التعليم ممتعاً ومليئاً بالألوان والفرح لكل الأطفال الأذكياء مثلكم! 🎓
+            </p>
+        </div>
+
+        <!-- القسم الثالث: الآية القرآنية -->
+        <div class="card">
+            <h2>✨ نور العلم</h2>
+            <div class="quran-box">
+                ﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾
+            </div>
+            <p>العلم هو النور الذي يضيء طريقنا نحو المستقبل.</p>
+        </div>
+
+        <!-- القسم الرابع: رسالة تعليمية -->
+        <div class="card" style="background-color: #FDFD96;">
+            <h2>🌟 رسالة لكم</h2>
+            <p>
+                يا أصدقائي، المدرسة ليست فقط للدراسة، بل هي مكان لنصنع الصداقات ونكتشف مواهبنا.<br>
+                تذكروا دائماً: <strong>الابتسامة</strong> هي مفتاح القلوب، و <strong>الاحترام</strong> هو أجمل صفة في الطالب المتميز.
+            </p>
+        </div>
+
+        <!-- القسم الخامس: اللعبة (JavaScript) -->
+        <div class="card">
+            <h2>🎮 لعبة: اختبر معلوماتك</h2>
+            <p>سؤال: ما هو الشيء الذي كلما أخذت منه كبر؟</p>
+            
+            <button class="btn btn-game" onclick="checkAnswer(false)">البحر 🌊</button>
+            <button class="btn btn-game" onclick="checkAnswer(true)">الحفرة 🕳️</button>
+            <button class="btn btn-game" onclick="checkAnswer(false)">الجبل 🏔️</button>
+
+            <div id="game-result"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        تم التصميم بحب 💖 بواسطة آلاء مسمح - 2024
+    </footer>
+
+    <script>
+        /* ================= أكواد الجافاسكريبت (JavaScript) ================= */
+        
+        // 1. وظيفة للتمرير السلس عند الضغط على زر البداية
+        function scrollToSection() {
+            document.getElementById('content-start').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // 2. وظيفة اللعبة (التحقق من الإجابة)
+        function checkAnswer(isCorrect) {
+            let resultDiv = document.getElementById('game-result');
+            
+            if (isCorrect) {
+                resultDiv.style.color = "green";
+                resultDiv.innerHTML = "🎉 إجابة صحيحة! أحسنت يا بطل/ة!";
+                // تشغيل صوت احتفال بسيط (اختياري) أو تأثير
+                confettiEffect(); 
+            } else {
+                resultDiv.style.color = "red";
+                resultDiv.innerHTML = "😅 حاول مرة أخرى.. أنت تستطيع!";
+            }
+        }
+
+        // تأثير بسيط يغير لون الخلفية للحظة عند الفوز (كدليل على الاحتفال)
+        function confettiEffect() {
+            document.body.style.backgroundColor = "#d4f1f4";
+            setTimeout(() => {
+                document.body.style.backgroundColor = "#FFF7F3";
+            }, 500);
+        }
+    </script>
+
+</body>
+</html>
